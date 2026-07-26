@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Chapter 11 Support Map | KSE Institute</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <a href="index.html" class="logo">KSE <span>| Institute</span></a>
+  <nav class="main-nav">
+    <ul>
+      <li><a href="#">About us</a></li>
+      <li><a href="#">Analytics</a></li>
+      <li><a href="#">Centers</a></li>
+      <li><a href="#">Projects</a></li>
+      <li><a href="#">Experts</a></li>
+      <li><a href="#">Newsroom</a></li>
+      <li><a href="#">Contacts</a></li>
+    </ul>
+    <div class="lang-switch">
+      <button class="active">UA</button>
+      <button>EN</button>
+    </div>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-dots tl"></div>
+  <div class="hero-dots br"></div>
+  <div class="hero-inner">
+    <h1>Chapter 11<br />Support Map</h1>
+    <p>
+      This coordination map links Ukraine's Cluster 5, Chapter 11 EU integration requirements with the
+      initiatives supporting their implementation. By visualizing where support is concentrated and where
+      gaps remain, it helps donors, government institutions, and partners better coordinate efforts, avoid
+      duplication, and identify opportunities for additional action.
+    </p>
+  </div>
+</section>
+
+<section class="dashboard container">
+  <div class="toggle-group">
+    <button class="active" data-group="thematic_category">Thematic category</button>
+    <button data-group="product">Product</button>
+    <button data-group="eu_regulation">EU Regulation</button>
+  </div>
+
+  <div class="chart-head">
+    <h3>List of thematic category</h3>
+    <div class="legend">
+      <span><i class="ongoing"></i>Number of ongoing projects</span>
+      <span><i class="completed"></i>Number of completed projects</span>
+    </div>
+  </div>
+
+  <div id="chartRows"></div>
+  <div class="chart-axis"><div></div><div class="scale"></div></div>
+</section>
+
+<section class="projects-section container" id="projects">
+  <h2 class="section-title">Projects</h2>
+
+  <div class="projects-top">
+    <aside class="filters-panel">
+      <div class="filters-head">
+        <h4>Filters</h4>
+        <button id="resetAll">Reset All</button>
+      </div>
+
+      <div class="filter-item"><span>Project status</span><span class="chev">⌄</span></div>
+      <div class="filter-item-body">Ongoing, Completed</div>
+
+      <div class="filter-item"><span>Product</span><span class="chev">⌄</span></div>
+      <div class="filter-item-body">Arable crops, Livestock, Horticulture, Seeds and propagating material…</div>
+
+      <div class="filter-item"><span>Thematic Category</span><span class="chev">⌄</span></div>
+      <div class="filter-item-body">Policy Impact Assessment, Product Standards, Governance…</div>
+
+      <div class="filter-item"><span>EU Legal Act</span><span class="chev">⌄</span></div>
+      <div class="filter-item-body">No specific EU legal act…</div>
+
+      <div class="filter-item"><span>NPAA Measure</span><span class="chev">⌄</span></div>
+      <div class="filter-item-body">No specific NPAA measure…</div>
+
+      <div class="filter-item"><span>Geographic coverage</span><span class="chev">⌄</span></div>
+      <div class="filter-item-body">National, Multi-regional, Regional, Oblast level…</div>
+
+      <div class="filter-item"><span>Support type</span><span class="chev">⌄</span></div>
+      <div class="filter-item-body">Legislative drafting, Capacity building, Technical assistance…</div>
+
+      <div class="filter-item"><span>Beneficiaries</span><span class="chev">⌄</span></div>
+      <div class="filter-item-body">Central government institutions, Small Farmers, Cooperatives…</div>
+
+      <div class="filter-item"><span>Implementing organization</span><span class="chev">⌄</span></div>
+      <div class="filter-item-body">Вільний ввід організації</div>
+
+      <div class="filter-item"><span>Funding organization</span><span class="chev">⌄</span></div>
+      <div class="filter-item-body">Вільний ввід організації</div>
+
+      <p class="filters-note">Компонент фільтрів у розробці — логіка фільтрації буде підключена на наступному етапі.</p>
+    </aside>
+
+    <div class="stats-card">
+      <div class="stats-numbers">
+        <div class="stat-total">
+          <div class="num" id="statTotal">—</div>
+          <div class="label">Projects</div>
+        </div>
+        <div class="stat-split">
+          <div>
+            <div class="num" id="statOngoing">—</div>
+            <div class="label">Ongoing</div>
+          </div>
+          <div>
+            <div class="num" id="statCompleted">—</div>
+            <div class="label">Completed</div>
+          </div>
+        </div>
+      </div>
+      <div class="stats-chips">
+        <span class="chip">✓ Arable crops</span>
+        <span class="chip">✓ Agricultu…</span>
+        <span class="chip">✓ Ongoing</span>
+        <span class="chip">✓ Seeds an…</span>
+        <span class="chip">✓ Completed</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="cards-grid" id="cardsGrid"></div>
+  <div class="pagination" id="pagination"></div>
+</section>
+
+<div class="link-cards">
+  <a href="#" class="link-card">Explore the complete map of EU integration requirements under Chapter 11<span class="arrow">↘</span></a>
+  <a href="#" class="link-card">National Programme for the Approximation of Ukrainian Legislation to the EU acquis<span class="arrow">↘</span></a>
+  <a href="#" class="link-card">KSE Eurointegration<span class="arrow">↘</span></a>
+</div>
+
+<section class="apply-section">
+  <h2>Start Application<br />Form</h2>
+  <div>
+    <p>This form is designed to register and monitor initiatives within Cluster 5, Chapter 11. Your input is crucial for mapping ongoing efforts, tracking support levels across thematic categories, and ensuring Ukraine's streamlined progress toward EU integration.</p>
+    <p><strong>Why it matters:</strong> The data you provide will feed directly into a public, interactive analytics dashboard. This ensures better coordination between the government, international donors, and project teams to maximize our collective impact.</p>
+    <div class="apply-buttons">
+      <a class="btn-primary" href="form.html">On this webpage →</a>
+      <a class="btn-primary" href="#" target="_blank">On Telegram chatbot →</a>
+    </div>
+  </div>
+</section>
+
+<section class="connect-section">
+  <div>
+    <h2>Stay Connected</h2>
+    <p>Have questions about project registration, data or coordination within Cluster 5, Chapter 11? Reach out to us. We bridge the gap between high-level policy frameworks and actionable, data-driven tracking to support Ukraine's European integration journey.</p>
+    <a class="email" href="mailto:cpfg@kse.org.ua">cpfg@kse.org.ua</a>
+  </div>
+  <div>
+    <svg class="wave-art" viewBox="0 0 500 400" xmlns="http://www.w3.org/2000/svg">
+      <g fill="none" stroke="#1a1aff" stroke-opacity="0.5">
+        <path d="M40 260 C 140 140, 260 340, 380 180 S 520 60, 470 20"/>
+        <path d="M60 280 C 160 160, 280 360, 400 200 S 540 80, 490 40"/>
+        <path d="M80 300 C 180 180, 300 380, 420 220 S 560 100, 510 60"/>
+        <path d="M100 320 C 200 200, 320 400, 440 240 S 580 120, 530 80"/>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-contact">
+      <p>Kyiv, Mykoly Shpaka St, 3</p>
+      <p>kse_institute@kse.org.ua</p>
+      <div class="socials">
+        <a href="#">in</a><a href="#">f</a><a href="#">x</a><a href="#">▶</a><a href="#">✈</a>
+      </div>
+    </div>
+    <div>
+      <h5>KSE Institute</h5>
+      <ul>
+        <li><a href="#">Centres</a></li>
+        <li><a href="#">Projects</a></li>
+        <li><a href="#">Experts</a></li>
+        <li><a href="#">News</a></li>
+        <li><a href="#">Contacts</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Kyiv School of Economics</h5>
+      <ul>
+        <li><a href="#">KSE Foundation</a></li>
+        <li><a href="#">KSE Graduate Business School</a></li>
+        <li><a href="#">KSE University</a></li>
+        <li><a href="#">KSE Publications</a></li>
+        <li><a href="#">KSE ProfTech</a></li>
+      </ul>
+    </div>
+    <div class="newsletter">
+      <h5>Subscribe to our newsletter</h5>
+      <input type="email" placeholder="Email*" />
+      <button>Subscribe</button>
+    </div>
+  </div>
+
+  <div class="footer-blobs">
+    <div class="col"><div class="blob"></div><div class="blob"></div></div>
+    <div class="col"><div class="blob"></div><div class="blob"></div></div>
+    <div class="col"><div class="blob"></div></div>
+    <div class="col"><div class="blob"></div><div class="blob"></div></div>
+    <div class="col"><div class="blob"></div><div class="blob"></div></div>
+    <div class="col"><div class="blob"></div></div>
+    <div class="col"><div class="blob"></div><div class="blob"></div></div>
+    <div class="col"><div class="blob"></div><div class="blob"></div></div>
+  </div>
+
+  <p class="copyright">Copyright © 2025 | All Rights Reserved</p>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
