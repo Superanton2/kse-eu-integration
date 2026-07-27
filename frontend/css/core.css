@@ -27,3 +27,14 @@ button { font-family: inherit; cursor: pointer; }
 img { max-width: 100%; display: block; }
 .container { max-width: var(--container); margin: 0 auto; padding: 0 24px; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+.container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 60px;
+    box-sizing: border-box;
+}
+
+.hero-content {
+    padding: 0 60px;
+}
