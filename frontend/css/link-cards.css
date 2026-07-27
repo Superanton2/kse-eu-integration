@@ -1,0 +1,78 @@
+.link-cards-section {
+    width: 100%;
+    margin-top: 100px; /* відступ зверху */
+    margin-bottom: 100px; /* відступ знизу */
+    display: flex;
+    justify-content: center;
+}
+
+.link-cards-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 60px;
+    gap: 20px;
+    width: 100%;
+    max-width: 1440px;
+}
+
+.link-card {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 24px 20px;
+    width: 100%;
+    max-width: 427px;
+    height: 190px;
+    border: 1px solid var(--primary-blue, #0038FF);
+    text-decoration: none;
+    background-color: var(--bg-white, #FFFFFF);
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.link-card:hover {
+    background-color: #F8F9FF;
+    transform: translateY(-5px);
+}
+
+.card-text {
+    width: 100%;
+    max-width: 387px;
+    font-family: 'Fixel Display', sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 33px;
+    color: var(--text-primary, #000000);
+}
+
+.card-arrow-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: flex-end;
+    width: 100%;
+    max-width: 387px;
+    height: 40px;
+}
+
+.arrow-icon {
+    font-size: 32px;
+    color: var(--primary-blue, #0038FF);
+    font-weight: bold;
+    line-height: 1;
+}
+
+@media (max-width: 1024px) {
+    .link-cards-container {
+        flex-direction: column;
+        padding: 0 24px;
+    }
+
+    .link-card {
+        max-width: 100%;
+        height: auto;
+        min-height: 190px;
+    }
+}
