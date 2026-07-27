@@ -1,0 +1,64 @@
+.header {
+    display: flex;
+    justify-content: space-between; /* Рівномірно розподіляє лого, меню та мову */
+    align-items: center;
+    padding: 40px 60px;
+    width: 100%;
+    box-sizing: border-box;
+    position: relative;
+    z-index: 10;
+    background: var(--bg-white, #FFFFFF);
+}
+
+.logo {
+    width: 189.94px;
+    height: 32px;
+}
+
+.nav-list {
+    display: flex;
+    align-items: center;
+    gap: 20px; /* відстань між двома пунктами в меню */
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-list a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--text-primary);
+    font-family: 'Fixel Display', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.nav-list .arrow img {
+    width: 20px;
+    height: 20px;
+    display: block;
+}
+
+.lang-switch {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.lang-switch a {
+    font-family: 'Fixel Display', sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 1;
+    text-decoration: none;
+    color: var(--text-primary);
+}
+
+.lang-switch a.active {
+    color: var(--primary-blue);
+    text-decoration: underline;
+    text-decoration-style: solid;
+    text-underline-offset: 4px;
+}

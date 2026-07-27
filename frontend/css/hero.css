@@ -1,0 +1,157 @@
+@import url('core.css');
+
+.hero {
+    position: relative;
+    min-height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: transparent;
+}
+
+.hero-bg {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 3;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+    padding: 0 24px;
+}
+
+.hero-title {
+    margin: 0;
+    font-family: 'Fixel Display', sans-serif;
+    font-weight: 700;
+    font-size: 100px;
+    line-height: 1.38;
+    text-align: center;
+    color: var(--primary-blue, #0038FF);
+    z-index: 5;
+}
+
+.hero-description {
+    margin: 0;
+    max-width: 874px;
+    font-family: 'Fixel Display', sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 1.4;
+    text-align: center;
+    z-index: 5;
+}
+
+
+.hero-bg {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    z-index: 1;
+    pointer-events: none;
+    clip-path: inset(0 -100% -100% -100%);
+}
+
+.ellipse {
+    position: absolute;
+    background: var(--green-background);
+    filter: blur(140px);
+    border-radius: 35%;
+}
+
+.ellipse-1 {
+    width: 334px; height: 324px;
+    top: -50px; left: -100px;
+}
+
+.ellipse-2 {
+    width: 334px; height: 324px;
+    top: 50px; left: -150px;
+}
+
+.ellipse-3 {
+    width: 391px; height: 361px;
+    top: 50%;
+    right: -150px;
+    transform: translateY(-50%) rotate(-31deg);
+}
+
+
+.hero-decor {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    z-index: 2;
+    pointer-events: none;
+    clip-path: inset(0 -100% -100% -100%);
+}
+
+.waves {
+    position: absolute;
+    top: -50px;
+    left: -50px;
+    width: 35vw;
+    max-width: 445px;
+}
+
+.decor-group {
+    position: absolute;
+    width: 150px;
+    height: 150px;
+}
+
+.group-left {
+    top: 50%;
+    left: 12%;
+    transform: translateY(-50%);
+}
+
+.group-right {
+    top: 65%;
+    right: 10%;
+}
+
+.dot-part {
+    position: absolute;
+}
+
+.left-up { top: 0; left: 27px; }
+.left-down { top: 54px; left: 0; }
+
+.right-up { top: 0; left: 68px; }
+.right-down { top: 104px; left: 0; }
+.right-mid { top: 138px; left: 68px; }
+
+
+@media (max-width: 768px) {
+    .hero {
+        min-height: 450px;
+    }
+
+    .hero-title {
+        font-size: 48px;
+        line-height: 1.2;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    /* Ховаємо крапки на телефоні, щоб вони не перекривали текст */
+    .decor-group {
+        display: none;
+    }
+
+    .waves {
+        width: 60vw;
+        opacity: 0.5;
+    }
+
+    .ellipse-3 {
+        right: -250px;
+    }
+}

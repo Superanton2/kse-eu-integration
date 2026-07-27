@@ -8,37 +8,57 @@
 </head>
 <body>
 
-<header class="site-header">
-  <a href="index.html" class="logo">KSE <span>| Institute</span></a>
+<header class="header">
+  <img src="assets/logo.svg" class="logo" alt="KSE Institute">
+
   <nav class="main-nav">
-    <ul>
-      <li><a href="#">About us</a></li>
-      <li><a href="#">Analytics</a></li>
-      <li><a href="#">Centers</a></li>
-      <li><a href="#">Projects</a></li>
+    <ul class="nav-list">
+      <li><a href="#">About us <span class="arrow"><img src="assets/icons/down.svg" alt=""></span></a></li>
+      <li><a href="#">Analytics <span class="arrow"><img src="assets/icons/down.svg" alt=""></span></a></li>
+      <li><a href="#">Centers <span class="arrow"><img src="assets/icons/down.svg" alt=""></span></a></li>
+      <li><a href="#">Projects <span class="arrow"><img src="assets/icons/down.svg" alt=""></span></a></li>
       <li><a href="#">Experts</a></li>
       <li><a href="#">Newsroom</a></li>
       <li><a href="#">Contacts</a></li>
     </ul>
-    <div class="lang-switch">
-      <button class="active">UA</button>
-      <button>EN</button>
-    </div>
   </nav>
+
+  <div class="lang-switch">
+    <a href="#" class="active">UA</a>
+    <a href="#">EN</a>
+  </div>
 </header>
 
 <section class="hero">
-  <div class="hero-dots tl"></div>
-  <div class="hero-dots br"></div>
-  <div class="hero-inner">
-    <h1>Chapter 11<br />Support Map</h1>
-    <p>
-      This coordination map links Ukraine's Cluster 5, Chapter 11 EU integration requirements with the
-      initiatives supporting their implementation. By visualizing where support is concentrated and where
-      gaps remain, it helps donors, government institutions, and partners better coordinate efforts, avoid
-      duplication, and identify opportunities for additional action.
-    </p>
-  </div>
+    <div class="hero-bg">
+        <div class="ellipse ellipse-1"></div>
+        <div class="ellipse ellipse-2"></div>
+        <div class="ellipse ellipse-3"></div>
+    </div>
+
+    <div class="hero-decor">
+        <img src="assets/waves.svg" class="decor waves" alt="">
+
+        <!-- left dots-->
+        <div class="decor-group group-left">
+            <img src="assets/dots_left_up.svg" class="dot-part left-up" alt="">
+            <img src="assets/dots_left_down.svg" class="dot-part left-down" alt="">
+        </div>
+
+        <!-- right dots -->
+        <div class="decor-group group-right">
+            <img src="assets/dots_right_up.svg" class="dot-part right-up" alt="">
+            <img src="assets/dots_right_down.svg" class="dot-part right-down" alt="">
+            <img src="assets/dots_right_middle.svg" class="dot-part right-mid" alt="">
+        </div>
+    </div>
+
+    <div class="hero-content">
+        <h1 class="hero-title">CHAPTER 11<br>SUPPORT MAP</h1>
+        <p class="hero-description">
+            This coordination map links Ukraine’s Cluster 5, Chapter 11 EU integration requirements with the initiatives supporting their implementation. By visualizing where support is concentrated and where gaps remain, it helps donors, government institutions, and partners better coordinate efforts, avoid duplication, and identify opportunities for additional action.
+        </p>
+    </div>
 </section>
 
 <section class="dashboard container">
