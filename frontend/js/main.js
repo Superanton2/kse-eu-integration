@@ -43,8 +43,9 @@ async function loadChart(groupBy) {
     const data = await res.json();
     renderChart(data.items);
   } catch (err) {
-    rowsEl.innerHTML = "<p style='color:#c00;font-size:13px;'>Не вдалося завантажити дані графіку.</p>";
+    rowsEl.innerHTML = "<p>Тут буде графік</p>";
     console.error(err);
+
   }
 }
 

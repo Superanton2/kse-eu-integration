@@ -62,96 +62,35 @@
 </section>
 
 <section class="dashboard container">
-  <div class="toggle-group">
-    <button class="active" data-group="thematic_category">Thematic category</button>
-    <button data-group="product">Product</button>
-    <button data-group="eu_regulation">EU Regulation</button>
-  </div>
-
-  <div class="chart-head">
-    <h3>List of thematic category</h3>
-    <div class="legend">
-      <span><i class="ongoing"></i>Number of ongoing projects</span>
-      <span><i class="completed"></i>Number of completed projects</span>
+    <div class="dashboard-tabs">
+        <button class="tab-btn active">Thematic category</button>
+        <button class="tab-btn">Product</button>
+        <button class="tab-btn">EU Regulation</button>
     </div>
-  </div>
 
-  <div id="chartRows"></div>
-  <div class="chart-axis"><div></div><div class="scale"></div></div>
+    <div class="dashboard-header">
+        <div class="dashboard-title">List of thematic category</div>
+        <div class="dashboard-legend">
+            <span class="legend-item">
+                <i class="color-box ongoing"></i> Number of ongoing projects
+            </span>
+            <span class="legend-item">
+                <i class="color-box completed"></i> Number of completed projects
+            </span>
+        </div>
+    </div>
+
+    <div id="chartRows" class="chart-placeholder">
+        <p>Тут буде графік</p>
+    </div>
 </section>
 
 <section class="projects-section container" id="projects">
-  <h2 class="section-title">Projects</h2>
+    <h2 class="projects-title">PROJECTS</h2>
 
-  <div class="projects-top">
-    <aside class="filters-panel">
-      <div class="filters-head">
-        <h4>Filters</h4>
-        <button id="resetAll">Reset All</button>
-      </div>
-
-      <div class="filter-item"><span>Project status</span><span class="chev">⌄</span></div>
-      <div class="filter-item-body">Ongoing, Completed</div>
-
-      <div class="filter-item"><span>Product</span><span class="chev">⌄</span></div>
-      <div class="filter-item-body">Arable crops, Livestock, Horticulture, Seeds and propagating material…</div>
-
-      <div class="filter-item"><span>Thematic Category</span><span class="chev">⌄</span></div>
-      <div class="filter-item-body">Policy Impact Assessment, Product Standards, Governance…</div>
-
-      <div class="filter-item"><span>EU Legal Act</span><span class="chev">⌄</span></div>
-      <div class="filter-item-body">No specific EU legal act…</div>
-
-      <div class="filter-item"><span>NPAA Measure</span><span class="chev">⌄</span></div>
-      <div class="filter-item-body">No specific NPAA measure…</div>
-
-      <div class="filter-item"><span>Geographic coverage</span><span class="chev">⌄</span></div>
-      <div class="filter-item-body">National, Multi-regional, Regional, Oblast level…</div>
-
-      <div class="filter-item"><span>Support type</span><span class="chev">⌄</span></div>
-      <div class="filter-item-body">Legislative drafting, Capacity building, Technical assistance…</div>
-
-      <div class="filter-item"><span>Beneficiaries</span><span class="chev">⌄</span></div>
-      <div class="filter-item-body">Central government institutions, Small Farmers, Cooperatives…</div>
-
-      <div class="filter-item"><span>Implementing organization</span><span class="chev">⌄</span></div>
-      <div class="filter-item-body">Вільний ввід організації</div>
-
-      <div class="filter-item"><span>Funding organization</span><span class="chev">⌄</span></div>
-      <div class="filter-item-body">Вільний ввід організації</div>
-
-      <p class="filters-note">Компонент фільтрів у розробці — логіка фільтрації буде підключена на наступному етапі.</p>
-    </aside>
-
-    <div class="stats-card">
-      <div class="stats-numbers">
-        <div class="stat-total">
-          <div class="num" id="statTotal">—</div>
-          <div class="label">Projects</div>
-        </div>
-        <div class="stat-split">
-          <div>
-            <div class="num" id="statOngoing">—</div>
-            <div class="label">Ongoing</div>
-          </div>
-          <div>
-            <div class="num" id="statCompleted">—</div>
-            <div class="label">Completed</div>
-          </div>
-        </div>
-      </div>
-      <div class="stats-chips">
-        <span class="chip">✓ Arable crops</span>
-        <span class="chip">✓ Agricultu…</span>
-        <span class="chip">✓ Ongoing</span>
-        <span class="chip">✓ Seeds an…</span>
-        <span class="chip">✓ Completed</span>
-      </div>
+    <div id="projects-container" class="projects-placeholder">
+        <p>Тут буде блок фільтрації та сітка проєктів</p>
     </div>
-  </div>
-
-  <div class="cards-grid" id="cardsGrid"></div>
-  <div class="pagination" id="pagination"></div>
 </section>
 
 <div class="link-cards">
