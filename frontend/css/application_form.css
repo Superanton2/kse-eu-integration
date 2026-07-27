@@ -1,0 +1,75 @@
+.application-form-section {
+    /* Додаємо вертикальні відступи для відділення від інших секцій */
+    padding: 100px 0;
+}
+
+.application-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Розділяє контейнер рівно на 2 колонки */
+    gap: 40px;
+    align-items: start;
+}
+
+.title-column h2,
+.text-column h2 {
+    font-family: 'Fixel Display', sans-serif;
+    font-size: 50px;
+    font-weight: 700;
+    line-height: 1.38; /* 69px / 50px */
+    text-transform: uppercase;
+    color: #000000;
+    margin: 0;
+}
+
+.content-column p,
+.text-column p {
+    font-family: 'Proxima Nova', sans-serif; /* Використовуємо глобальне правило для основного тексту */
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.38; /* 25px / 18px */
+    color: #000000;
+    margin-top: 0;
+    margin-bottom: 24px;
+}
+
+.content-column .mb-bottom {
+    margin-bottom: 40px; /* Більший відступ перед кнопками */
+}
+
+/* СТИЛІ КНОПОК */
+.form-buttons {
+    display: flex;
+    flex-wrap: wrap; /* Дозволяє кнопкам переноситись на менших екранах */
+    gap: 24px;
+}
+
+.btn-primary {
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    height: 50px;
+    background-color: var(--primary-blue, #0038FF);
+    text-decoration: none;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px); /* Ефект легкого підняття */
+    background-color: #0028CC; /* Трохи темніший синій при наведенні */
+}
+
+.btn-primary span {
+    font-family: 'Fixel Display', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: #FFFFFF;
+    margin-right: 40px; /* Відступ до іконки згідно з Figma */
+}
+
+.btn-icon {
+    width: 20px;
+    height: 20px;
+    /* У Figma вказано rotate(90deg) для стрілки.
+       Якщо ваш arrow.svg дивиться вгору/вниз, розкоментуйте рядок нижче: */
+    /* transform: rotate(90deg); */
+}

@@ -1,0 +1,59 @@
+.stay-connected-section {
+    padding: 80px 0;
+    position: relative;
+    /* overflow-x: hidden; вже задано глобально, але графіка може виходити за межі */
+}
+
+.connected-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center; /* Вирівнювання тексту та SVG по центру вертикалі */
+}
+
+.text-column {
+    display: flex;
+    flex-direction: column;
+    gap: 40px; /* Відстань між заголовком, текстом та лінком */
+    max-width: 538px;
+}
+
+.text-column h2 {
+    margin: 0;
+}
+
+.text-column p {
+    margin: 0;
+}
+
+.email-link {
+    font-family: 'Fixel Display', sans-serif;
+    font-size: 18px;
+    line-height: 1.22;
+    color: var(--primary-blue, #0038FF);
+    text-decoration: underline;
+    transition: opacity 0.2s ease;
+}
+
+.email-link:hover {
+    text-decoration: none;
+    opacity: 0.8;
+}
+
+.graphic-column {
+    display: flex;
+    justify-content: flex-end; /* Притискає графіку до правого краю контейнера */
+    position: relative;
+}
+
+.waves-graphic {
+    width: 100%;
+    max-width: 631px; /* Максимальна ширина SVG згідно з Figma */
+    height: auto;
+    /* transform: scaleX(-1) rotate(-45deg); */
+    height: 614.1863450839355;
+    angle: 136.41 deg;
+    opacity: 0.5;
+    top: -109.66px;
+    left: 553.72px;
+}
