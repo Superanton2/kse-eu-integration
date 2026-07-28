@@ -1,7 +1,9 @@
 .link-cards-section {
-    width: 100%;
+    max-width: 1320px;
+
     margin-top: 100px; /* відступ зверху */
     margin-bottom: 100px; /* відступ знизу */
+    margin-left: 60px;
     display: flex;
     justify-content: center;
 }
@@ -26,25 +28,25 @@
     width: 100%;
     max-width: 427px;
     height: 190px;
-    border: 1px solid var(--primary-blue, #0038FF);
+    border: 1px solid var(--primary-blue);
     text-decoration: none;
-    background-color: var(--bg-white, #FFFFFF);
+    background-color: var(--background);
     transition: background-color 0.3s ease, transform 0.3s ease;
 }
 
 .link-card:hover {
-    background-color: #F8F9FF;
+    background-color: var(--background-secondary);
     transform: translateY(-5px);
 }
 
 .card-text {
     width: 100%;
     max-width: 387px;
-    font-family: 'Fixel Display', sans-serif;
+    font-family: var(--font-heading), sans-serif;
     font-weight: 700;
     font-size: 24px;
     line-height: 33px;
-    color: var(--text-primary, #000000);
+    color: var(--text-black);
 }
 
 .card-arrow-container {
@@ -59,7 +61,7 @@
 
 .arrow-icon {
     font-size: 32px;
-    color: var(--primary-blue, #0038FF);
+    color: var(--primary-blue);
     font-weight: bold;
     line-height: 1;
 }

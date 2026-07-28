@@ -1,5 +1,5 @@
 .projects-section {
-    max-width: 1260px;
+    max-width: 1320px;
     margin: 80px auto 40px auto;
     display: flex;
     flex-direction: column;
@@ -8,29 +8,29 @@
 
 .projects-title {
     margin: 0;
-    font-family: 'Fixel Display', sans-serif;
+    font-family: var(--font-heading), sans-serif;
     font-weight: 700;
     font-size: 50px;
     line-height: 1.38;
-    color: var(--text-primary, #000000);
+    color: var(--text-black);
     text-transform: uppercase;
 }
 
 .projects-placeholder {
     width: 100%;
     height: 708px;
-    border: 2px dashed #000000;
+    border: 2px dashed var(--background);
     border-radius: 4px;
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: #fafafa;
+    background-color: var(--background-secondary);
 }
 
 .projects-placeholder p {
-    color: #ff0000 !important;
-    font-family: 'Proxima Nova', sans-serif;
-    font-size: 22px !important;
+    color: var(--red);
+    font-family: var(--font-body), sans-serif;
+    font-size: 30px; /* warning size */
     font-weight: 600;
     text-align: center;
 }
@@ -50,19 +50,19 @@
 }
 
 .card-placeholder {
-    height: 603px;
-    border: 2px dashed #000000;
+    height: 600px;
+    border: 2px dashed var(--background);
     border-radius: 4px;
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: #fafafa;
+    background-color: var(--background-secondary);
 }
 
 .card-placeholder p {
-    color: #ff0000 !important;
-    font-family: 'Proxima Nova', sans-serif;
-    font-size: 22px !important;
+    color: var(--red);
+    font-family: var(--font-body), sans-serif;
+    font-size: 30px !important;
     font-weight: 600;
     text-align: center;
 }
@@ -91,11 +91,11 @@
 }
 
 .page-btn.prev {
-    background: #E6EBFF;
-    color: #000000;
+    background: --secondary-blue;
+    color: var(--text-black);
 }
 
 .page-btn.next {
-    background: var(--primary-blue, #0038FF);
-    color: #FFFFFF; /* Колір стрілочки */
+    background: var(--primary-blue);
+    color: var(--text-white) /* Колір стрілочки */
 }

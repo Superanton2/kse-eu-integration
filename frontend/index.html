@@ -1,243 +1,275 @@
 <!DOCTYPE html>
 <html lang="uk">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Chapter 11 Support Map | KSE Institute</title>
-<link rel="stylesheet" href="css/style.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chapter 11 Support Map | KSE Institute</title>
+    <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
+    <header class="header">
+        <div class="container header-container">
 
-<header class="header">
-  <img src="assets/logo.svg" class="logo" alt="KSE Institute">
-
-  <nav class="main-nav">
-    <ul class="nav-list">
-      <li><a href="#">About us <span class="arrow"><img src="assets/icons/down.svg" alt=""></span></a></li>
-      <li><a href="#">Analytics <span class="arrow"><img src="assets/icons/down.svg" alt=""></span></a></li>
-      <li><a href="#">Centers <span class="arrow"><img src="assets/icons/down.svg" alt=""></span></a></li>
-      <li><a href="#">Projects <span class="arrow"><img src="assets/icons/down.svg" alt=""></span></a></li>
-      <li><a href="#">Experts</a></li>
-      <li><a href="#">Newsroom</a></li>
-      <li><a href="#">Contacts</a></li>
-    </ul>
-  </nav>
-
-  <div class="lang-switch">
-    <a href="#" class="active">UA</a>
-    <a href="#">EN</a>
-  </div>
-</header>
-
-<section class="hero">
-    <div class="hero-bg">
-        <div class="ellipse ellipse-1"></div>
-        <div class="ellipse ellipse-2"></div>
-        <div class="ellipse ellipse-3"></div>
-    </div>
-
-    <div class="hero-decor">
-        <img src="assets/waves_upper.svg" class="decor waves" alt="">
-
-        <!-- left dots-->
-        <div class="decor-group group-left">
-            <img src="assets/dots_left_up.svg" class="dot-part left-up" alt="">
-            <img src="assets/dots_left_down.svg" class="dot-part left-down" alt="">
-        </div>
-
-        <!-- right dots -->
-        <div class="decor-group group-right">
-            <img src="assets/dots_right_up.svg" class="dot-part right-up" alt="">
-            <img src="assets/dots_right_down.svg" class="dot-part right-down" alt="">
-            <img src="assets/dots_right_middle.svg" class="dot-part right-mid" alt="">
-        </div>
-    </div>
-
-    <div class="hero-content">
-        <h1 class="hero-title">CHAPTER 11<br>SUPPORT MAP</h1>
-        <p class="hero-description">
-            This coordination map links Ukraine’s Cluster 5, Chapter 11 EU integration requirements with the initiatives supporting their implementation. By visualizing where support is concentrated and where gaps remain, it helps donors, government institutions, and partners better coordinate efforts, avoid duplication, and identify opportunities for additional action.
-        </p>
-    </div>
-</section>
-
-
-<section class="dashboard container">
-    <div class="dashboard-tabs">
-        <button class="tab-btn active">Thematic category</button>
-        <button class="tab-btn">Product</button>
-        <button class="tab-btn">EU Regulation</button>
-    </div>
-
-    <div class="dashboard-header">
-        <div class="dashboard-title">List of thematic category</div>
-        <div class="dashboard-legend">
-            <span class="legend-item">
-                <i class="color-box ongoing"></i> Number of ongoing projects
-            </span>
-            <span class="legend-item">
-                <i class="color-box completed"></i> Number of completed projects
-            </span>
-        </div>
-    </div>
-
-    <div id="chartRows" class="chart-placeholder">
-        <p>Тут буде графік</p>
-    </div>
-</section>
-
-<section class="projects-section container" id="projects">
-    <h2 class="projects-title">PROJECTS</h2>
-
-    <div id="projects-container" class="projects-placeholder">
-        <p>Тут буде блок фільтрації та сітка проєктів</p>
-    </div>
-</section>
-
-<div class="projects-list-container">
-
-    <div class="cards-grid">
-        <div class="card-placeholder"><p>Ліва колонка карток</p></div>
-        <div class="card-placeholder"><p>Права колонка карток</p></div>
-    </div>
-
-    <div class="pagination">
-        <button class="page-btn prev">←</button>
-        <button class="page-btn next">→</button>
-    </div>
-
-</div>
-
-
-<section class="link-cards-section">
-    <div class="link-cards-container">
-
-        <a href="#" class="link-card">
-            <span class="card-text">Explore the complete map of EU integration requirements under Chapter 11</span>
-            <span class="card-arrow-container">
-                <img src="assets/icons/arrow.svg" class="arrow" alt="↘">
-            </span>
-        </a>
-
-        <a href="#" class="link-card">
-            <span class="card-text">National Programme for the Approximation of Ukrainian Legislation to the EU acquis</span>
-            <span class="card-arrow-container">
-                <img src="assets/icons/arrow.svg" class="arrow" alt="↘">
-            </span>
-        </a>
-
-        <a href="#" class="link-card">
-            <span class="card-text">KSE Eurointegration</span>
-            <span class="card-arrow-container">
-                <img src="assets/icons/arrow.svg" class="arrow" alt="↘">
-            </span>
-        </a>
-
-    </div>
-</section>
-
-<section class="application-form-section">
-    <div class="container application-container">
-        <div class="title-column">
-            <h2>START APPLICATION<br>FORM</h2>
-        </div>
-        <div class="content-column">
-            <p>This form is designed to register and monitor initiatives within Cluster 5, Chapter 11. Your input is crucial for mapping ongoing efforts, tracking support levels across thematic categories, and ensuring Ukraine's streamlined progress toward EU integration.</p>
-            <p class="mb-bottom">Why it matters: The data you provide will feed directly into a public, interactive analytics dashboard. This ensures better coordination between the government, international donors, and project teams to maximize our collective impact.</p>
-
-            <div class="form-buttons">
-                <a href="#" class="btn-primary">
-                    <span>On this webpage</span>
-                    <img src="assets/icons/arrow.svg" alt="Arrow Right" class="btn-icon">
-                </a>
-                <a href="#" class="btn-primary">
-                    <span>On Telegram chatbot</span>
-                    <img src="assets/icons/arrow.svg" alt="Arrow Right" class="btn-icon">
+            <!-- logo -->
+            <div class="header__logo">
+                <a href="#">
+                    <img src="assets/logo.svg" alt="KSE Institute Logo">
                 </a>
             </div>
+
+            <!-- menu -->
+            <nav class="header__menu">
+                <ul class="nav-list">
+                    <li>
+                        <a href="#">About us <img src="assets/icons/down.svg" alt="Drop" class="nav-arrow"></a>
+                    </li>
+                    <li>
+                        <a href="#">Analytics <img src="assets/icons/down.svg" alt="Drop" class="nav-arrow"></a>
+                    </li>
+                    <li>
+                        <a href="#">Centers <img src="assets/icons/down.svg" alt="Drop" class="nav-arrow"></a>
+                    </li>
+                    <li>
+                        <a href="#">Projects <img src="assets/icons/down.svg" alt="Drop" class="nav-arrow"></a>
+                    </li>
+                    <li><a href="#">Experts</a></li>
+                    <li><a href="#">Newsroom</a></li>
+                    <li><a href="#">Contacts</a></li>
+                </ul>
+            </nav>
+
+            <!-- lang switch -->
+            <div class="header__lang">
+                <div class="lang-switch">
+                    <a href="index-uk.html">UK</a>
+                    <a href="index.html" class="active">EN</a>
+                </div>
+            </div>
+
         </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-bg">
+            <div class="ellipse ellipse-1"></div>
+            <div class="ellipse ellipse-2"></div>
+            <div class="ellipse ellipse-3"></div>
+        </div>
+
+        <div class="hero-decor">
+            <img src="assets/waves_upper.svg" class="decor waves" alt="">
+
+            <!-- left dots-->
+            <div class="decor-group group-left">
+                <img src="assets/dots_left_up.svg" class="dot-part left-up" alt="">
+                <img src="assets/dots_left_down.svg" class="dot-part left-down" alt="">
+            </div>
+
+            <!-- right dots -->
+            <div class="decor-group group-right">
+                <img src="assets/dots_right_up.svg" class="dot-part right-up" alt="">
+                <img src="assets/dots_right_down.svg" class="dot-part right-down" alt="">
+                <img src="assets/dots_right_middle.svg" class="dot-part right-mid" alt="">
+            </div>
+        </div>
+
+        <div class="hero-content">
+            <h1 class="hero-title">CHAPTER 11<br>SUPPORT MAP</h1>
+            <p class="hero-description">
+                This coordination map links Ukraine’s Cluster 5, Chapter 11 EU integration requirements with the initiatives supporting their implementation. By visualizing where support is concentrated and where gaps remain, it helps donors, government institutions, and partners better coordinate efforts, avoid duplication, and identify opportunities for additional action.
+            </p>
+        </div>
+    </section>
+
+
+    <section class="dashboard container">
+        <div class="dashboard-tabs">
+            <button class="tab-btn active">Thematic category</button>
+            <button class="tab-btn">Product</button>
+            <button class="tab-btn">EU Regulation</button>
+        </div>
+
+        <div class="dashboard-header">
+            <div class="dashboard-title">List of thematic category</div>
+            <div class="dashboard-legend">
+                <span class="legend-item">
+                    <i class="color-box ongoing"></i> Number of ongoing projects
+                </span>
+                <span class="legend-item">
+                    <i class="color-box completed"></i> Number of completed projects
+                </span>
+            </div>
+        </div>
+
+        <div id="chartRows" class="chart-placeholder">
+            <p>Тут буде графік</p>
+        </div>
+    </section>
+
+    <section class="projects-section container" id="projects">
+        <h2 class="projects-title">PROJECTS</h2>
+
+        <div id="projects-container" class="projects-placeholder">
+            <p>Тут буде блок фільтрації та сітка проєктів</p>
+        </div>
+    </section>
+
+    <div class="projects-list-container">
+
+        <div class="cards-grid">
+            <div class="card-placeholder"><p>Ліва колонка карток</p></div>
+            <div class="card-placeholder"><p>Права колонка карток</p></div>
+        </div>
+
+        <div class="pagination">
+            <button class="page-btn prev">←</button>
+            <button class="page-btn next">→</button>
+        </div>
+
     </div>
-</section>
 
-<section class="stay-connected-section">
-    <div class="container connected-container">
-        <div class="text-column">
-            <h2>STAY CONNECTED</h2>
-            <p>Have questions about project registration, data or coordination within Cluster 5, Chapter 11? Reach out to us. We bridge the gap between high-level policy frameworks and actionable, data-driven tracking to support Ukraine’s European integration journey.</p>
-            <a href="mailto:cpfg@kse.org.ua" class="email-link">cpfg@kse.org.ua</a>
+
+    <section class="link-cards-section">
+        <div class="link-cards-container">
+
+            <a href="#" class="link-card">
+                <span class="card-text">Explore the complete map of EU integration requirements under Chapter 11</span>
+                <span class="card-arrow-container">
+                    <img src="assets/icons/arrow.svg" class="arrow" alt="↘">
+                </span>
+            </a>
+
+            <a href="#" class="link-card">
+                <span class="card-text">National Programme for the Approximation of Ukrainian Legislation to the EU acquis</span>
+                <span class="card-arrow-container">
+                    <img src="assets/icons/arrow.svg" class="arrow" alt="↘">
+                </span>
+            </a>
+
+            <a href="#" class="link-card">
+                <span class="card-text">KSE Eurointegration</span>
+                <span class="card-arrow-container">
+                    <img src="assets/icons/arrow.svg" class="arrow" alt="↘">
+                </span>
+            </a>
+
         </div>
-        <div class="graphic-column">
-            <img src="assets/waves_bottom.svg" alt="" class="waves-graphic">
+    </section>
+
+    <section class="application-form-section">
+        <div class="container application-container">
+            <div class="title-column">
+                <h2>START APPLICATION<br>FORM</h2>
+            </div>
+            <div class="content-column">
+                <p>This form is designed to register and monitor initiatives within Cluster 5, Chapter 11. Your input is crucial for mapping ongoing efforts, tracking support levels across thematic categories, and ensuring Ukraine's streamlined progress toward EU integration.</p>
+                <p class="mb-bottom">Why it matters: The data you provide will feed directly into a public, interactive analytics dashboard. This ensures better coordination between the government, international donors, and project teams to maximize our collective impact.</p>
+
+                <div class="form-buttons">
+                    <a href="#" class="btn-primary">
+                        <span>On this webpage</span>
+                        <img src="assets/icons/arrow.svg" alt="Arrow Right" class="btn-icon">
+                    </a>
+                    <a href="#" class="btn-primary">
+                        <span>On Telegram chatbot</span>
+                        <img src="assets/icons/arrow.svg" alt="Arrow Right" class="btn-icon">
+                    </a>
+                </div>
+            </div>
         </div>
-    </div>
-</section>
+    </section>
 
-<footer class="site-footer">
-    <div class="footer-top">
+    <section class="stay-connected-section">
+        <div class="container connected-container">
+            <div class="text-column">
+                <h2>STAY CONNECTED</h2>
+                <p>Have questions about project registration, data or coordination within Cluster 5, Chapter 11? Reach out to us. We bridge the gap between high-level policy frameworks and actionable, data-driven tracking to support Ukraine’s European integration journey.</p>
+                <a href="mailto:cpfg@kse.org.ua" class="email-link">cpfg@kse.org.ua</a>
+            </div>
+            <div class="graphic-column">
+                <img src="assets/waves_bottom.svg" alt="" class="waves-graphic">
+            </div>
+        </div>
+    </section>
 
+    <footer class="site-footer">
+        <div class="container footer-top-container">
 
-        <div class="footer-col col-1">
-            <h3 class="footer-title">Kyiv, Mykoly Shpaka St, 3</h3>
-            <div class="footer-links col-1-links">
+            <!-- Column 1 -->
+            <div class="footer-col footer-col-1">
+                <h3 class="footer-title">Kyiv, Mykoly Shpaka St, 3</h3>
                 <a href="mailto:kse_institute@kse.org.ua" class="footer-link">kse_institute@kse.org.ua</a>
+
+                <div class="footer-social">
+                    <a href="#" class="footer-social-link"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M17.619 0H2.38095C1.06667 0 0 1.06667 0 2.38095V17.619C0 18.9333 1.06667 20 2.38095 20H17.619C18.9333 20 20 18.9333 20 17.619V2.38095C20 1.06667 18.9333 0 17.619 0ZM6.19048 7.61905V16.6667H3.33333V7.61905H6.19048ZM3.33333 4.98571C3.33333 4.31905 3.90476 3.80952 4.7619 3.80952C5.61905 3.80952 6.15714 4.31905 6.19048 4.98571C6.19048 5.65238 5.65714 6.19048 4.7619 6.19048C3.90476 6.19048 3.33333 5.65238 3.33333 4.98571ZM16.6667 16.6667H13.8095C13.8095 16.6667 13.8095 12.2571 13.8095 11.9048C13.8095 10.9524 13.3333 10 12.1429 9.98095H12.1048C10.9524 9.98095 10.4762 10.9619 10.4762 11.9048C10.4762 12.3381 10.4762 16.6667 10.4762 16.6667H7.61905V7.61905H10.4762V8.83809C10.4762 8.83809 11.3952 7.61905 13.2429 7.61905C15.1333 7.61905 16.6667 8.91905 16.6667 11.5524V16.6667Z" fill="white"/></svg></a>
+                    <a href="#" class="footer-social-link"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M17.619 0H2.38095C1.06667 0 0 1.06667 0 2.38095V17.619C0 18.9333 1.06667 20 2.38095 20H17.619C18.9333 20 20 18.9333 20 17.619V2.38095C20 1.06667 18.9333 0 17.619 0ZM15.7143 7.14286H14.7619C13.7429 7.14286 13.3333 7.38095 13.3333 8.09524V9.52381H15.7143L15.2381 11.9048H13.3333V19.0476H10.9524V11.9048H9.04762V9.52381H10.9524V8.09524C10.9524 6.19048 11.9048 4.7619 13.8095 4.7619C15.1905 4.7619 15.7143 5.2381 15.7143 5.2381V7.14286Z" fill="white"/></svg></a>
+                    <a href="#" class="footer-social-link"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1.81818 0C0.813636 0 0 0.813636 0 1.81818V18.1818C0 19.1864 0.813636 20 1.81818 20H18.1818C19.1864 20 20 19.1864 20 18.1818V1.81818C20 0.813636 19.1864 0 18.1818 0H1.81818ZM4.22585 4.54545H8.41797L10.8647 8.04332L13.892 4.54545H15.2113L11.4577 8.89205L16.0494 15.4545H11.8572L9.1424 11.5732L5.79013 15.4545H4.44957L8.54581 10.7227L4.22585 4.54545ZM6.25355 5.62145L12.3935 14.3732H14.0199L7.8782 5.62145H6.25355Z" fill="white"/></svg></a>
+                </div>
             </div>
-            <div class="footer-social">
-                <a href="#" class="footer-social-link">
-                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><g clip-path="url(#clip0)"><path d="M17.619 0H2.38095C1.06667 0 0 1.06667 0 2.38095V17.619C0 18.9333 1.06667 20 2.38095 20H17.619C18.9333 20 20 18.9333 20 17.619V2.38095C20 1.06667 18.9333 0 17.619 0ZM6.19048 7.61905V16.6667H3.33333V7.61905H6.19048ZM3.33333 4.98571C3.33333 4.31905 3.90476 3.80952 4.7619 3.80952C5.61905 3.80952 6.15714 4.31905 6.19048 4.98571C6.19048 5.65238 5.65714 6.19048 4.7619 6.19048C3.90476 6.19048 3.33333 5.65238 3.33333 4.98571ZM16.6667 16.6667H13.8095C13.8095 16.6667 13.8095 12.2571 13.8095 11.9048C13.8095 10.9524 13.3333 10 12.1429 9.98095H12.1048C10.9524 9.98095 10.4762 10.9619 10.4762 11.9048C10.4762 12.3381 10.4762 16.6667 10.4762 16.6667H7.61905V7.61905H10.4762V8.83809C10.4762 8.83809 11.3952 7.61905 13.2429 7.61905C15.1333 7.61905 16.6667 8.91905 16.6667 11.5524V16.6667Z" fill="white"></path></g><defs><clipPath id="clip0"><rect width="20" height="20" fill="white"></rect></clipPath></defs></svg>
-                </a>
-                <a href="#" class="footer-social-link">
-                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><g clip-path="url(#clip1)"><path d="M17.619 0H2.38095C1.06667 0 0 1.06667 0 2.38095V17.619C0 18.9333 1.06667 20 2.38095 20H17.619C18.9333 20 20 18.9333 20 17.619V2.38095C20 1.06667 18.9333 0 17.619 0ZM15.7143 7.14286H14.7619C13.7429 7.14286 13.3333 7.38095 13.3333 8.09524V9.52381H15.7143L15.2381 11.9048H13.3333V19.0476H10.9524V11.9048H9.04762V9.52381H10.9524V8.09524C10.9524 6.19048 11.9048 4.7619 13.8095 4.7619C15.1905 4.7619 15.7143 5.2381 15.7143 5.2381V7.14286Z" fill="white"></path></g><defs><clipPath id="clip1"><rect width="20" height="20" fill="white"></rect></clipPath></defs></svg>
-                </a>
-                <a href="#" class="footer-social-link">
-                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><g clip-path="url(#clip2)"><path d="M1.81818 0C0.813636 0 0 0.813636 0 1.81818V18.1818C0 19.1864 0.813636 20 1.81818 20H18.1818C19.1864 20 20 19.1864 20 18.1818V1.81818C20 0.813636 19.1864 0 18.1818 0H1.81818ZM4.22585 4.54545H8.41797L10.8647 8.04332L13.892 4.54545H15.2113L11.4577 8.89205L16.0494 15.4545H11.8572L9.1424 11.5732L5.79013 15.4545H4.44957L8.54581 10.7227L4.22585 4.54545ZM6.25355 5.62145L12.3935 14.3732H14.0199L7.8782 5.62145H6.25355Z" fill="white"></path></g><defs><clipPath id="clip2"><rect width="20" height="20" fill="white"></rect></clipPath></defs></svg>
-                </a>
-                <a href="#" class="footer-social-link">
-                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M10.2445 2C10.7785 2.003 12.1146 2.016 13.5347 2.073L14.0387 2.09501C15.4678 2.16201 16.8958 2.27802 17.6049 2.47503C18.5499 2.74105 19.292 3.51509 19.543 4.49716C19.943 6.05725 19.993 9.09944 19.999 9.83649L20 9.9885V10.1625C19.993 10.8996 19.943 13.9427 19.543 15.5018C19.289 16.4869 18.5459 17.262 17.6049 17.524C16.8958 17.721 15.4678 17.837 14.0387 17.904L13.5347 17.927C12.1146 17.983 10.7785 17.997 10.2445 17.999L10.0095 18H9.75449C8.62443 17.993 3.89819 17.942 2.39412 17.524C1.45007 17.258 0.707035 16.4839 0.456023 15.5018C0.0560029 13.9417 0.0060003 10.8996 0 10.1625V9.83649C0.0060003 9.09944 0.0560029 6.05625 0.456023 4.49716C0.710036 3.51209 1.45307 2.73705 2.39512 2.47603C3.89819 2.057 8.62543 2.006 9.75549 2H10.2445ZM7.9994 6.50028V13.5007L13.9997 10.0005L7.9994 6.50028Z" fill="white"></path></svg>
-                </a>
-                <a href="#" class="footer-social-link">
-                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><g clip-path="url(#clip3)"><path d="M10 0C4.48 0 0 4.48 0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0ZM14.64 6.8C14.49 8.38 13.84 12.22 13.51 13.99C13.37 14.74 13.09 14.99 12.83 15.02C12.25 15.07 11.81 14.64 11.25 14.27C10.37 13.69 9.87 13.33 9.02 12.77C8.03 12.12 8.67 11.76 9.24 11.18C9.39 11.03 11.95 8.7 12 8.49C12.0069 8.45819 12.006 8.42517 11.9973 8.3938C11.9886 8.36244 11.9724 8.33367 11.95 8.31C11.89 8.26 11.81 8.28 11.74 8.29C11.65 8.31 10.25 9.24 7.52 11.08C7.12 11.35 6.76 11.49 6.44 11.48C6.08 11.47 5.4 11.28 4.89 11.11C4.26 10.91 3.77 10.8 3.81 10.45C3.83 10.27 4.08 10.09 4.55 9.9C7.47 8.63 9.41 7.79 10.38 7.39C13.16 6.23 13.73 6.03 14.11 6.03C14.19 6.03 14.38 6.05 14.5 6.15C14.6 6.23 14.63 6.34 14.64 6.42C14.63 6.48 14.65 6.66 14.64 6.8Z" fill="white"></path></g><defs><clipPath id="clip3"><rect width="20" height="20" fill="white"></rect></clipPath></defs></svg>
-                </a>
+
+            <!-- Column 2 -->
+            <div class="footer-col footer-col-2">
+                <h3 class="footer-title">KSE Institute</h3>
+                <ul class="footer-menu">
+                    <li><a href="#" class="footer-menu-link">Centres</a></li>
+                    <li><a href="#" class="footer-menu-link">Projects</a></li>
+                    <li><a href="#" class="footer-menu-link">Experts</a></li>
+                    <li><a href="#" class="footer-menu-link">News</a></li>
+                    <li><a href="#" class="footer-menu-link">Contacts</a></li>
+                </ul>
             </div>
+
+            <!-- Column 3 -->
+            <div class="footer-col footer-col-3">
+                <h3 class="footer-title">Kyiv School of Economics</h3>
+                <ul class="footer-menu">
+                    <li><a href="#" class="footer-menu-link">KSE Foundation</a></li>
+                    <li><a href="#" class="footer-menu-link">KSE Graduate Business School</a></li>
+                    <li><a href="#" class="footer-menu-link">KSE University</a></li>
+                    <li><a href="#" class="footer-menu-link">KSE Publications</a></li>
+                    <li><a href="#" class="footer-menu-link">KSE ProfTech</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 4 -->
+            <div class="footer-col footer-col-4">
+                <h3 class="footer-title">Subscribe to our newsletter</h3>
+                <form class="footer-form" action="" method="post">
+                    <input type="email" name="email" class="footer-form-input" placeholder="Email*" required>
+                    <button type="submit" class="footer-form-button">Subscribe</button>
+                </form>
+            </div>
+
         </div>
 
-        <div class="footer-col col-2">
-            <h3 class="footer-title">KSE Institute</h3>
-            <div class="footer-links">
-                <a href="#" class="footer-link">Centres</a>
-                <a href="#" class="footer-link">Projects</a>
-                <a href="#" class="footer-link">Experts</a>
-                <a href="#" class="footer-link">News</a>
-                <a href="#" class="footer-link">Contacts</a>
+        <!-- Bottom Graphic & Copyright -->
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <svg class="footer-mask" viewBox="0 0 1320 510" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <mask id="mask_footer" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="1320" height="510">
+                        <circle cx="83.9881" cy="255" r="83.9881" fill="#D9D9D9"></circle>
+                        <circle cx="412.988" cy="255" r="83.9881" fill="#D9D9D9"></circle>
+                        <circle cx="1072.99" cy="84.9998" r="83.9881" fill="#D9D9D9"></circle>
+                        <circle cx="742.988" cy="84.9998" r="83.9881" fill="#D9D9D9"></circle>
+                        <circle cx="83.9881" cy="425" r="83.9881" fill="#D9D9D9"></circle>
+                        <circle cx="412.988" cy="425" r="83.9881" fill="#D9D9D9"></circle>
+                        <circle cx="1072.99" cy="255" r="83.9881" fill="#D9D9D9"></circle>
+                        <circle cx="742.988" cy="255" r="83.9881" fill="#D9D9D9"></circle>
+                        <rect x="165.977" y="170" width="164.024" height="340" rx="82.0118" fill="#D9D9D9"></rect>
+                        <rect x="825.977" width="164.024" height="340" rx="82.0118" fill="#D9D9D9"></rect>
+                        <rect x="1155.98" width="164.024" height="340" rx="82.0118" fill="#D9D9D9"></rect>
+                        <rect x="495.977" width="164.024" height="510" rx="82.0118" fill="#D9D9D9"></rect>
+                    </mask>
+                    <g mask="url(#mask_footer)">
+                        <rect width="1320" height="510" fill="white"></rect>
+                    </g>
+                </svg>
+                <div class="copyright"><span>Copyright © 2026</span> | All Rights Reserved</div>
             </div>
         </div>
+    </footer>
 
-        <div class="footer-col col-3">
-            <h3 class="footer-title">Kyiv School of Economics</h3>
-            <div class="footer-links">
-                <a href="#" class="footer-link">KSE Foundation</a>
-                <a href="#" class="footer-link">KSE Graduate Business School</a>
-                <a href="https://university.kse.ua/" class="footer-link">KSE University</a>
-                <a href="#" class="footer-link">KSE Publications</a>
-                <a href="#" class="footer-link">KSE ProfTech</a>
-            </div>
-        </div>
-
-        <div class="footer-col col-4">
-            <h3 class="footer-title">Subscribe to our newsletter</h3>
-            <form class="footer-form" action="" method="post">
-                <input type="email" name="email" class="footer-form-input" placeholder="Email*" required>
-                <button type="submit" class="footer-form-button">Subscribe</button>
-            </form>
-        </div>
-
-    </div>
-
-    <img src="assets/footer_mask.svg" class="footer-mask" alt="">
-    <div class="footer-copyright">Copyright © 2026 | All Rights Reserved</div>
-
-</footer>
-
-<script src="js/config.js"></script>
-<script src="js/main.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/main.js"></script>
 </body>
 </html>

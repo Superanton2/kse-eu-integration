@@ -1,13 +1,18 @@
 .header {
-    display: flex;
-    justify-content: space-between; /* Рівномірно розподіляє лого, меню та мову */
-    align-items: center;
-    padding: 40px 60px;
+    height: 110px;
+    position: fixed;
+    top: 0;
+    z-index: 999;
     width: 100%;
-    box-sizing: border-box;
-    position: relative;
-    z-index: 10;
-    background: var(--bg-white, #FFFFFF);
+    background-color: var(--bg-primary);
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 40px;
+    padding-bottom: 40px;
 }
 
 .logo {
@@ -18,19 +23,16 @@
 .nav-list {
     display: flex;
     align-items: center;
-    gap: 20px; /* відстань між двома пунктами в меню */
+    gap: 20px;  /* distance between two items in the menu */
     list-style: none;
-    margin: 0;
-    padding: 0;
 }
 
 .nav-list a {
     display: flex;
     align-items: center;
     gap: 10px;
-    text-decoration: none;
-    color: var(--text-primary);
-    font-family: 'Fixel Display', sans-serif;
+    color: var(--text-black);
+    font-family: var(--font-heading);
     font-size: 18px;
     font-weight: 600;
 }
@@ -38,7 +40,6 @@
 .nav-list .arrow img {
     width: 20px;
     height: 20px;
-    display: block;
 }
 
 .lang-switch {
@@ -48,17 +49,14 @@
 }
 
 .lang-switch a {
-    font-family: 'Fixel Display', sans-serif;
+    font-family: var(--font-heading);
     font-weight: 600;
     font-size: 18px;
-    line-height: 1;
-    text-decoration: none;
     color: var(--text-primary);
 }
 
 .lang-switch a.active {
     color: var(--primary-blue);
     text-decoration: underline;
-    text-decoration-style: solid;
     text-underline-offset: 4px;
 }
