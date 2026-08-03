@@ -13,8 +13,10 @@
     --placeholder-border: #E0E0E0;
 
     /* Typography */
-    --font-heading: 'Fixel Display', sans-serif;
-    --font-body: 'Proxima Nova', sans-serif;
+/*    --font-heading: 'Fixel Display', sans-serif;
+    --font-body: 'Proxima Nova', sans-serif; */
+    --fixel-display: 'Fixel Display', sans-serif;
+    --proxima-nova: 'Proxima Nova', sans-serif;
 
     /* Layout */
     --container-max-width: 1440px;

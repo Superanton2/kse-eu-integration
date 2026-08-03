@@ -1,154 +1,102 @@
-.hero {
+/* Hero section wrapper */
+.hero-section {
     position: relative;
-    min-height: 600px;
+    padding: 180px 0 140px 0;
+    /* Soft green gradient using rgba equivalent of #B5E700 */
+    background: linear-gradient(135deg, rgba(181, 231, 0, 0.4) 0%, rgba(181, 231, 0, 0.1) 40%, #FFFFFF 100%);
+    overflow: hidden;
     display: flex;
     justify-content: center;
     align-items: center;
-    background: transparent;
+    min-height: 600px;
 }
 
-.hero-bg {
+/* Decorative left wave */
+.hero-wave {
     position: absolute;
-    top: 0; left: 0; right: 0; bottom: 0;
+    top: 0;
+    bottom: 0;
+    width: 45vw;
+    max-width: 600px;
     z-index: 1;
     pointer-events: none;
 }
 
+.hero-wave-left {
+    left: 0;
+    background: url('../assets/waves_upper.svg') no-repeat left top;
+    background-size: contain;
+}
+
+/* Floating dots */
+.hero-dots {
+    position: absolute;
+    z-index: 2;
+    pointer-events: none;
+    height: auto;
+}
+
+.dots-left {
+    width: 196px;
+    left: 8vw;
+    bottom: 15%;
+}
+
+.dots-right {
+    width: 100px;
+    right: 8vw;
+    bottom: 25%;
+}
+
+/* Main text content */
 .hero-content {
     position: relative;
     z-index: 3;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 60px;
-    padding: 0 24px;
+    gap: 40px;
+    text-align: center;
 }
 
 .hero-title {
-    margin: 0;
-    font-family: var(--font-heading), sans-serif;
+    font-family: var(--fixel-display);
     font-weight: 700;
-    font-size: 100px;
-    line-height: 1.38;
-    text-align: center;
+    font-size: 80px;
+    line-height: 1.2;
     color: var(--primary-blue);
-    z-index: 5;
+    margin: 0;
+    text-transform: uppercase;
 }
 
 .hero-description {
-    margin: 0;
-    max-width: 875px;
-    font-family: var(--font-heading), sans-serif;
+    font-family: var(--proxima-nova);
     font-weight: 400;
     font-size: 18px;
     line-height: 1.4;
-    text-align: center;
-    z-index: 5;
+    color: var(--text-black);
+    max-width: 900px;
+    margin: 0 auto;
 }
 
-
-.hero-bg {
-    position: absolute;
-    top: 0; left: 0; width: 100%; height: 100%;
-    z-index: 1;
-    pointer-events: none;
-    clip-path: inset(0 -100% -100% -100%);
+/* Responsive adjustments */
+@media (max-width: 1440px) {
+    .dots-left { left: 3vw; }
+    .dots-right { right: 3vw; }
 }
 
-.ellipse {
-    position: absolute;
-    background: var(--accent-green);
-    filter: blur(150px); /* how fast blur */
-    border-radius: 40%;
+@media (max-width: 1024px) {
+    .hero-title { font-size: 60px; }
+    .hero-wave { opacity: 0.3; }
+    .hero-dots { transform: scale(0.8); }
 }
-
-.ellipse-1 {
-    width: 334px; height: 324px;
-    top: -50px; left: -100px;
-}
-
-.ellipse-2 {
-    width: 334px; height: 324px;
-    top: 50px; left: -150px;
-}
-
-.ellipse-3 {
-    width: 391px; height: 361px;
-    top: 50%;
-    right: -150px;
-    transform: translateY(-50%) rotate(-31deg);
-}
-
-
-.hero-decor {
-    position: absolute;
-    top: 0; left: 0; width: 100%; height: 100%;
-    z-index: 2;
-    pointer-events: none;
-    clip-path: inset(0 -100% -100% -100%);
-}
-
-.waves {
-    position: absolute;
-    top: -50px;
-    left: -50px;
-    width: 35vw;
-    max-width: 445px;
-}
-
-.decor-group {
-    position: absolute;
-    width: 150px;
-    height: 150px;
-}
-
-.group-left {
-    top: 50%;
-    left: 12%;
-    transform: translateY(-30%);
-}
-
-.group-right {
-    top: 65%;
-    right: 10%;
-}
-
-.dot-part {
-    position: absolute;
-}
-
-.left-up { top: 0; left: 27px; }
-.left-down { top: 54px; left: 0; }
-
-.right-up { top: 0; left: 68px; }
-.right-down { top: 104px; left: 0; }
-.right-mid { top: 138px; left: 68px; }
-
 
 @media (max-width: 768px) {
-    .hero {
-        min-height: 450px;
+    .hero-title { font-size: 40px; }
+    .hero-section {
+        padding: 140px 0 80px 0;
+        min-height: 400px;
     }
-
-    .hero-title {
-        font-size: 48px;
-        line-height: 1.2;
-    }
-
-    .hero-description {
-        font-size: 16px;
-    }
-
-    .decor-group {
-        display: none;
-    }
-
-    .waves {
-        width: 60vw;
-        opacity: 0.5;
-    }
-
-    .ellipse-3 {
-        right: -250px;
-    }
+    .hero-dots { display: none; }
+    .hero-wave { opacity: 0.15; }
 }

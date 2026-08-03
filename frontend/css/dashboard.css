@@ -28,7 +28,7 @@
     background: var(--primary-blue);
     border: 1px solid var(--primary-blue);
 
-    font-family: var(--font-body), sans-serif;
+    font-family: var(--proxima-nova), sans-serif;
     font-weight: 400;
     font-size: 16px;
     color: var(--text-white);
@@ -51,7 +51,7 @@
 .dashboard-title {
     width: 300px; /* Approximate width of the left column with text on the layout of the graph */
 
-    font-family: var(--font-body), sans-serif;
+    font-family: var(--proxima-nova), sans-serif;
     font-weight: 400;
     font-size: 16px;
     color: var(--text-black);
@@ -68,7 +68,7 @@
     display: flex;
     align-items: center;
     gap: 8px;
-    font-family: var(--font-body), sans-serif;
+    font-family: var(--proxima-nova), sans-serif;
     font-weight: 400;
     font-size: 16px;
     color: var(--text-black);
@@ -102,7 +102,7 @@
 
 .chart-placeholder p {
     color: var(--red);
-    font-family: var(--font-body), sans-serif;
+    font-family: var(--proxima-nova), sans-serif;
     font-size: 30px; /* warning size */
     font-weight: 600;
     text-align: center;

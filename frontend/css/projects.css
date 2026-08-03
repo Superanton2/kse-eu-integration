@@ -8,7 +8,7 @@
 
 .projects-title {
     margin: 0;
-    font-family: var(--font-heading), sans-serif;
+    font-family: var(--fixel-display), sans-serif;
     font-weight: 700;
     font-size: 50px;
     line-height: 1.38;
@@ -29,7 +29,7 @@
 
 .projects-placeholder p {
     color: var(--red);
-    font-family: var(--font-body), sans-serif;
+    font-family: var(--proxima-nova), sans-serif;
     font-size: 30px; /* warning size */
     font-weight: 600;
     text-align: center;
@@ -61,7 +61,7 @@
 
 .card-placeholder p {
     color: var(--red);
-    font-family: var(--font-body), sans-serif;
+    font-family: var(--proxima-nova), sans-serif;
     font-size: 30px !important;
     font-weight: 600;
     text-align: center;
